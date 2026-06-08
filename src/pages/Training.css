@@ -1,0 +1,497 @@
+/* ── Training Page ── */
+.training-page {
+  padding-top:120px;
+  min-height: 100vh;
+  background: #0d1117;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Hero */
+.training-hero {
+  background: #0d1117;
+  border-bottom: 1px solid #1e2a38;
+  padding: 3rem 2.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.training-hero-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+
+.training-hero-sub {
+  font-size: 0.9rem;
+  color: #6b7a8d;
+  margin: 0.3rem 0 0;
+}
+
+/* Tabs */
+.training-tabs {
+  display: flex;
+  border-bottom: 1px solid #1e2a38;
+  background: #0d1117;
+  padding: 0 2.5rem;
+  gap: 0;
+}
+
+.training-tab {
+  padding: 1rem 1.5rem;
+  font-size: 0.85rem;
+  color: #6b7a8d;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+  font-family: inherit;
+  text-transform: capitalize;
+}
+
+.training-tab:hover {
+  color: #cdd6e0;
+}
+
+.training-tab.active {
+  color: #4ade80;
+  border-bottom-color: #4ade80;
+}
+
+/* Section */
+.training-section {
+  padding: 2rem 2.5rem;
+}
+
+.section-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #3d5068;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+/* Category Grid */
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+.cat-card {
+  background: #131c27;
+  border: 1px solid #1e2a38;
+  border-radius: 12px;
+  padding: 1.2rem 1rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: center;
+}
+
+.cat-card:hover {
+  border-color: #2a3d54;
+  background: #172030;
+}
+
+.cat-card.active {
+  border-color: #4ade80;
+  background: #0f1e14;
+}
+
+.cat-icon {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.cat-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #cdd6e0;
+}
+
+.cat-count {
+  font-size: 0.7rem;
+  color: #3d5068;
+  margin-top: 2px;
+}
+
+/* Exercise List */
+.ex-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ex-item {
+  background: #131c27;
+  border: 1px solid #1e2a38;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: border-color 0.15s;
+  cursor: default;
+}
+
+.ex-item:hover {
+  border-color: #2a3d54;
+}
+
+.ex-thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: #1a2636;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.ex-info {
+  flex: 1;
+}
+
+.ex-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.ex-meta {
+  font-size: 0.75rem;
+  color: #3d5068;
+  margin-top: 2px;
+}
+
+.sets-row {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.set-pill {
+  background: #1a2636;
+  border-radius: 6px;
+  padding: 3px 10px;
+  font-size: 0.7rem;
+  color: #8a9bb0;
+}
+
+.ex-badge {
+  font-size: 0.7rem;
+  padding: 4px 12px;
+  border-radius: 20px;
+  flex-shrink: 0;
+  font-weight: 500;
+}
+
+.badge-compound {
+  background: #0f1e14;
+  color: #4ade80;
+  border: 1px solid #1a3d24;
+}
+
+.badge-isolation {
+  background: #0f1722;
+  color: #60a5fa;
+  border: 1px solid #1a2f4a;
+}
+
+.badge-bodyweight {
+  background: #1a1508;
+  color: #fbbf24;
+  border: 1px solid #3d3010;
+}
+
+/* Weekly Planner */
+.week-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.day-col {
+  background: #131c27;
+  border: 1px solid #1e2a38;
+  border-radius: 12px;
+  padding: 0.8rem 0.6rem;
+  text-align: center;
+  min-height: 130px;
+}
+
+.day-col.rest {
+  background: #0f1520;
+  opacity: 0.6;
+}
+
+.day-col.today {
+  border-color: #4ade80;
+}
+
+.day-name {
+  font-size: 0.65rem;
+  color: #3d5068;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.day-label {
+  font-size: 0.75rem;
+  color: #4ade80;
+  font-weight: 600;
+}
+
+.day-exercises {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.day-ex {
+  font-size: 0.65rem;
+  color: #4a6278;
+  background: #1a2636;
+  border-radius: 4px;
+  padding: 2px 4px;
+}
+
+.day-rest-text {
+  font-size: 0.75rem;
+  color: #2a3d54;
+  margin-top: 10px;
+}
+
+.planner-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+.btn-red {
+  background: #4ade80;
+  color: #0a1a0f;
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.25rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.15s;
+}
+
+.btn-red:hover {
+  background: #22c55e;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #6b7a8d;
+  border: 1px solid #1e2a38;
+  border-radius: 8px;
+  padding: 0.65rem 1.25rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.btn-ghost:hover {
+  border-color: #2a3d54;
+  color: #cdd6e0;
+}
+
+/* Progress */
+.prog-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+.prog-card {
+  background: #131c27;
+  border: 1px solid #1e2a38;
+  border-radius: 12px;
+  padding: 1.1rem 1rem;
+}
+
+.prog-val {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.prog-unit {
+  font-size: 0.8rem;
+  color: #4ade80;
+  margin-left: 3px;
+}
+
+.prog-label {
+  font-size: 0.75rem;
+  color: #3d5068;
+  margin-top: 2px;
+}
+
+.prog-delta {
+  font-size: 0.72rem;
+  color: #4ade80;
+  margin-top: 6px;
+}
+
+/* Bar Chart */
+.bar-chart {
+  background: #131c27;
+  border: 1px solid #1e2a38;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 90px;
+}
+
+.bar-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  height: 100%;
+  justify-content: flex-end;
+}
+
+.bar {
+  width: 100%;
+  border-radius: 4px 4px 0 0;
+  background: #4ade80;
+  min-height: 4px;
+  transition: opacity 0.15s;
+}
+
+.bar-day {
+  font-size: 0.65rem;
+  color: #2a3d54;
+}
+
+/* Exercise Demos */
+.demo-select-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.demo-btn {
+  background: #131c27;
+  border: 1px solid #1e2a38;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-size: 0.8rem;
+  color: #6b7a8d;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.demo-btn:hover {
+  border-color: #2a3d54;
+  color: #cdd6e0;
+}
+
+.demo-btn.active {
+  border-color: #4ade80;
+  color: #4ade80;
+  background: #0f1e14;
+}
+
+.demo-card {
+  background: #131c27;
+  border: 1px solid #1e2a38;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.demo-gif {
+  width: 140px;
+  height: 140px;
+  background: #0d1117;
+  border: 1px solid #1e2a38;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.demo-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin: 0 0 1rem 0;
+}
+
+.demo-steps {
+  flex: 1;
+}
+
+.demo-step {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  align-items: flex-start;
+}
+
+.step-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #4ade80;
+  color: #0a1a0f;
+  font-size: 0.7rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.step-text {
+  font-size: 0.82rem;
+  color: #6b7a8d;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .training-hero { padding: 2rem 1.25rem 1.5rem; }
+  .training-tabs { padding: 0 1.25rem; }
+  .training-section { padding: 1.5rem 1.25rem; }
+  .week-grid { grid-template-columns: repeat(4, 1fr); }
+  .prog-cards { grid-template-columns: repeat(2, 1fr); }
+  .demo-card { flex-direction: column; }
+  .demo-gif { width: 100%; height: 120px; }
+}
