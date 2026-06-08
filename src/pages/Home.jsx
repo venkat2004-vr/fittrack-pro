@@ -123,7 +123,7 @@ function Home() {
       {/* SECTION 2 */}
       <section className="next-section">
         <div className="next-text">
-          <h1>Know what to train next 💪</h1>
+          <h1>Know what to train nexts 💪</h1>
           <p>Get personalized workout suggestions based on your progress.</p>
           <button className="btn-primary bounce-btn" onClick={() => navigate("/training")}>
             <span>Start Training</span><span className="btn-arrow">→</span>
